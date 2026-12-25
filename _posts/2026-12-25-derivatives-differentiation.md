@@ -1,3 +1,10 @@
+---
+layout: post
+title: "3.2 Derivatives and Differentiation"
+date: 2026-12-25 12:00:00 -0800
+categories:
+   - machinelearning
+---
 Many critical phenomenon cannot be represented with linear functions, and require non-linear functions such as polynominals, logarithmic functions, exponential functions, and rational functions where the shape of a graph is a curve instead of a straight line. Approximating the change at any point requires drawing a tangent line, which represents the rate of change given some infinitely small change. The derivative informs the slope of a function at some point. The derivative of a function is denoted by the following condition, where if a function f(x) has a point x = a, then the derivative, f'(a) at point a is given by (f(a + h) - f(a)) / h as h approaches zero, assuming that the limit exists, meaning that the function is continuious and differentiable at that point. This method is valid, but is tedious at larger scales, and multiple methods are used including the power rule, sum rule, product rule, quotient rule, and chain rules. In the context of machine learning (ML), gradient descent is an optimization technique that relies on derivatives and iteraction to minimize or maximize parameters to achieve some end objective. Other use cases of derivatives include linear regression, logistic regression, and neural networking. One also has higher-order derivatives, like the second derivative, which is the derivative of the derivative.
 
 The first basic derivative rule is the treatment of constants. Since a constant value (C) does not change over the course of a the function, such as a straight line along the x-axis at y = 4, the slope of that function is always equal to zero. The power rule is used where x is raised to the power of an exponential. The power rule states that if f(x) = x^n, then the derivatives f'(x) = nx^(n-1). [include a proof for the power rule and example]
