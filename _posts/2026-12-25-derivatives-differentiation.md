@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "3.2 Derivatives and Differentiation"
-date: 2026-12-25 12:00:00 -0800
+date: 2026-12-25 00:00:00 -0800
 categories:
    - machinelearning
 ---
