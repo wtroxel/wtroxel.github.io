@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "3.1 to 3.4 Multivariate Calculus"
+title: "3.3 Multivariate Calculus"
 date: 2026-12-27 00:00:00 -0800
 categories:
    - machinelearning
