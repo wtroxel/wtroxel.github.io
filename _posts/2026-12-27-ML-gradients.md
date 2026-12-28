@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "4.1 to 4.4 Multivariate Calculus"
+title: "4.1 to 4.4 Machine Learning Gradients"
 date: 2026-12-25 00:00:00 -0800
 categories:
    - machinelearning
